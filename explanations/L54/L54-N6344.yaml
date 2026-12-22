@@ -1,0 +1,31 @@
+neuron: L54-N6344
+data: pilot/fineweb-10m-sparse
+label: "court opinion headers and speaker attributions"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: format-markup
+  explanation: >-
+    Fires in the header text of US court opinions, such as judge lists ("Before: VAN GRAAFEILAND, WINTER,
+    and SACK"), "Circuit Judge" lines and lists of Justices. It also fires on bracketed or transcript speaker
+    attributions ("[ABC's Claire]", "Great to be here, Mark"). 15 of the top 32 exemplars fit. In a random
+    sample of 40 of its 626 strong firings, about 13 fit.
+  fires_on: "judge names and caption lines in court opinions, and speaker attributions in quotes or transcripts"
+  not_on: "untested"
+  evidence: [0, 1, 2, 4, 6, 9, 11, 12, 14, 16, 17, 19, 22, 27, 29]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Mixed firings with no shared pattern: counts and dates ("three out of five", "120 h"), privacy-policy
+    lists, award and TV text.
+  fires_on: "mixed, often numbers and list items"
+  not_on: "untested"
+  evidence: []
+  verification: untested
+relation: none
+relation_note: >-
+  The negative side has no clear job of its own, so no relation to the positive side could be found.
+by:
+  - {github: roshaneyshah, method: human}
