@@ -1,0 +1,30 @@
+neuron: L54-N6351
+data: pilot/fineweb-10m-sparse
+label: "inside names of agencies and institutions"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: phrase-idiom
+  explanation: >-
+    Fires on words inside the names of agencies and institutions, such as "Pittsburgh Water and Sewer",
+    "London Philharmonic", "Czech National Bank", "Skin Cancer Clinic" and "National Association of Wheat".
+    14 of the top 32 exemplars fit. In a random sample of 40 of its 599 strong firings, about 11 fit.
+  fires_on: "words such as National, Water, Cancer or Philharmonic inside an organization's name"
+  not_on: "untested"
+  evidence: [3, 5, 6, 8, 10, 11, 12, 13, 16, 17, 19, 24, 27, 28]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Lumped: lab biology (writhing tests, neutrophils, pulmonary function), religious group names (Muslim,
+    Inter-Religious) and dogs barking. No single pattern.
+  fires_on: "mixed, mostly biomedical lab text and religious group names"
+  not_on: "untested"
+  evidence: [0, 1, 2, 4, 6, 7, 8, 10, 12, 14]
+  verification: untested
+relation: none
+relation_note: >-
+  The negative side has no clear job of its own, so no relation to the positive side could be found.
+by:
+  - {github: roshaneyshah, method: human}
