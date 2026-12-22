@@ -1,0 +1,30 @@
+neuron: L54-N6287
+data: pilot/fineweb-10m-sparse
+label: "leisure venues, games, sports and comics"
+positive:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Mixed firings, often right before a name or number in news-style lists ("you had Moynihan and you had",
+    "the 754th", "arrives at Palau"). No shared topic.
+  fires_on: "mixed, often before a name or number in a list"
+  not_on: "untested"
+  evidence: []
+  verification: untested
+negative:
+  status: explained
+  confidence: weak
+  cue_type: semantic-topic
+  explanation: >-
+    Fires in text about leisure and entertainment: casinos (Borgata), greyhound racing, mini golf, arcades,
+    sports games, comics (the Atom, Stan Lee), TV shows and role-playing games. 25 of the top 32 exemplars fit.
+    In a random sample of 40 of its 1,464 strong firings, about 17 fit.
+  fires_on: "text about casinos, arcades, sports, comics, TV and games"
+  not_on: "untested"
+  evidence: [0, 2, 4, 5, 7, 10, 11, 12, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+relation: none
+relation_note: >-
+  The positive side has no clear job of its own, so no relation to the negative side could be found.
+by:
+  - {github: roshaneyshah, method: human}
