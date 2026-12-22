@@ -1,0 +1,28 @@
+neuron: L54-N6297
+data: pilot/fineweb-10m-sparse
+label: "no clear pattern on either side"
+positive:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Lumped: the "inter" prefix (intercranial, interstitial, intermolecular), money and interest rates, and
+    game publisher credits ("published by", "Publisher:"). No single pattern.
+  fires_on: "mixed, including the inter- prefix and rates or prices"
+  not_on: "untested"
+  evidence: [0, 1, 2, 18, 19]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Some firings sit right before a named example or credit ("such as", "including", "written by", "from
+    The Games Company"), but many are casino spam and plant variety lists. Too mixed to name a job.
+  fires_on: "mixed, sometimes the slot before a named example"
+  not_on: "untested"
+  evidence: [5, 8, 9, 11, 12]
+  verification: untested
+relation: none
+relation_note: >-
+  Neither side has a clear job, so no relation could be found.
+by:
+  - {github: roshaneyshah, method: human}
